@@ -75,9 +75,9 @@ dotnet build src/AutoImageTurner.sln
 dotnet test src/AutoImageTurner.sln
 ```
 
-- Single target framework `net10.0-windows`, `WinExe`, `UseWindowsForms`, `RuntimeIdentifiers`
+- Single target framework `net11.0-windows`, `WinExe`, `UseWindowsForms`, `RuntimeIdentifiers`
   `win-x64`. This is a Windows only application, unlike the language library it references. The test
-  project targets `net10.0-windows` as well.
+  project targets `net11.0-windows` as well.
 - All build properties live directly in the two `.csproj` files and are duplicated there. There is
   no `Directory.Build.props` in this repository.
 - `TreatWarningsAsErrors` is enabled, so every warning breaks the build, NuGet warnings (`NU****`)
